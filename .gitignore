@@ -1,0 +1,55 @@
+# ---- General ----
+.DS_Store
+*.pyc
+__pycache__/
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+*.log
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- OS files ----
+Thumbs.db
+
+# ---- Data (structure only) ----
+data/*
+!data/dataset.yaml
+!data/README.md
+
+# ---- Kaggle credentials (DO NOT COMMIT) ----
+Kaggle API/
+kaggle.json
+
+# ---- Training outputs ----
+# نگه داشتن خروجی‌های تحلیلی سبک و حذف فایل‌های حجیم
+runs/*
+!runs/**/results.png
+!runs/**/PR_curve.png
+!runs/**/F1_curve.png
+!runs/**/P_curve.png
+!runs/**/R_curve.png
+!runs/**/confusion_matrix.png
+!runs/**/confusion_matrix_normalized.png
+!runs/**/labels.jpg
+!runs/**/labels_correlogram.jpg
+
+# ---- Weights / large artifacts ----
+**/weights/*
+!**/weights/README.md
+*.pt
+*.onnx
+*.engine
+*.ckpt
+
+# ---- Videos / media large ----
+*.mp4
+*.avi
+*.mov
+
+# ---- Heavy docs ----
+*.pdf
+*.html
